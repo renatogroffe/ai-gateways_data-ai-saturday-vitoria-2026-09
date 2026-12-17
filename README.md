@@ -18,3 +18,7 @@ Evento: **Data & AI Saturday Vitória 2026**
 Data: **19/09/2026 (sábado)**
 
 Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, Cybersegurança, LLMs, Segurança, OpenBao, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, NVIDIA NeMo Guardrails, Langfuse...**
+
+Site do evento: **https://www.mvpconf.com.br/conf/br/2026**
+
+Local: **UniSales - Centro Universitário Salesiano - Avenida Vitória, 950 - Forte São João - Vitória-ES - CEP: 29017-022**
