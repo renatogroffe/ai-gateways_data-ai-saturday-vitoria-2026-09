@@ -6,3 +6,13 @@ Tecnologias abordadas: APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Doc
 Exemplos discutidos durante a apresentação:
 * AI Gateway com APISIX + OpenBao (secrets) + OpenTelemetry + Langfuse (Observabilidade) + Microsoft Foundry + Google Vertex: https://github.com/renatogroffe/apisix-ai-gateway-openbao-foundry-vertex-otel-langfuse-grafana-prometheus-dockercompose
 * Implementando guardrails com NVidia NeMo Guardrails: https://github.com/renatogroffe/nvidianemoguardrails-microsoftfoundry-otel-grafana-dockercompose
+
+---
+
+## Informações sobre o evento
+
+Título da apresentação: **AI Gateways: mais segurança e maior governança em suas soluções de Inteligência Artificial!**
+
+Evento: **Data & AI Saturday Vitória 2026**
+
+Data: **19/09/2026 (sábado)**
