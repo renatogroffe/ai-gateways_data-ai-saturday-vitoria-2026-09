@@ -20,3 +20,7 @@ Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificia
 Links do evento: **[Sympla](https://www.sympla.com.br/evento/data-ai-saturday-vitoria-2026-1156/3443729)** | **[Data ES - Site](https://dataes.com.br/)** | **[Sessionize](https://sessionize.com/data-ai-saturday-vitoria-2026)**
 
 Local: **UniSales - Centro Universitário Salesiano - Avenida Vitória, 950 - Forte São João - Vitória-ES - CEP: 29017-022**
+
+Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
