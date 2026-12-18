@@ -32,7 +32,12 @@ Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft
 
 ---
 
-1
+![Renato e Milton palestrando 1](img/ai-gateway-01.jpeg)
+
+![Renato e Milton palestrando 2](img/ai-gateway-02.jpeg)
+
+![Renato e Milton palestrando 3](img/ai-gateway-05.jpeg)
+
 
 2
 
