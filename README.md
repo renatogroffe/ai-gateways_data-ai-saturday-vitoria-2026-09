@@ -19,7 +19,7 @@ Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificia
 
 Número de participantes: **25 pessoas**
 
-Links do evento: **[Sympla](https://www.sympla.com.br/evento/data-ai-saturday-vitoria-2026-1156/3443729)** | **[TIES - Site](https://ties.dev.br/)** | **[Sessionize](https://sessionize.com/data-ai-saturday-vitoria-2026)** | **[Sessionize - Grade](https://sessionize.com/api/v2/7fy0yzsk/view/Sessions)** | **[Sessionize - Descritivo Palestras](https://sessionize.com/api/v2/7fy0yzsk/view/GridSmart)**
+Links do evento: **[Sympla](https://www.sympla.com.br/evento/data-ai-saturday-vitoria-2026-1156/3443729)** | **[TIES - Site](https://ties.dev.br/)** | **[Sessionize](https://sessionize.com/data-ai-saturday-vitoria-2026)** | **[Sessionize - Descritivo Palestras](https://sessionize.com/api/v2/7fy0yzsk/view/Sessions)** | **[Sessionize - Grade](https://sessionize.com/api/v2/7fy0yzsk/view/GridSmart)**
 
 Local: **UniSales - Centro Universitário Salesiano - Avenida Vitória, 950 - Forte São João - Vitória-ES - CEP: 29017-022**
 
