@@ -11,6 +11,8 @@ Exemplos discutidos durante a apresentação:
 
 Título da apresentação: **AI Gateways: mais segurança e maior governança em suas soluções de Inteligência Artificial!**
 
+Descritivo da apresentação: *Confira nesta apresentação o que são AI Gateways e de que maneira estas soluções podem contribuir para um trabalho mais seguro em projetos de Inteligência Artificial, gerenciando de integrações disponibilizadas sob a forma de MCP Servers ao acesso a Agents e modelos de AI!*
+
 Evento: **Data & AI Saturday Vitória 2026**
 
 Data: **19/09/2026 (sábado)**
@@ -42,3 +44,7 @@ Deixo aqui meus agradecimentos ao ao **Talles Valiatti (Microsoft MVP)**, ao **C
 ![Renato e Milton palestrando 6](img/ai-gateway-08.jpg)
 
 ![Renato e Milton palestrando 7](img/ai-gateway-09.jpg)
+
+![Grade do Evento](img/grade-01.png)
+
+![Descritivo da Palestra](img/descritivo-01.png)
