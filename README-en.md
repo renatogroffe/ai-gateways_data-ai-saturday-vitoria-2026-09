@@ -29,7 +29,7 @@ Visit this [**link**](/img/) to view all photos from the presentation.
 
 This talk was presented together with my friend **Milton Camara (Microsoft MVP)**.
 
-I would also like to thank **Talles Valiatti (Microsoft MVP)**, **Christyan Oliveira (TI-ES)**, **Luiz Vitor (Power Tunning)**, **Felipe Faria (AzureBrasil.cloud)**, **Renyo Borges (TI-ES)**, and the other organizers for all their support in enabling me to participate as a speaker at another edition of **Data & AI Saturday Vitoria** in **Vitoria**.
+We would like to express our gratitude to **Talles Valiatti (Microsoft MVP)**, **Christyan Oliveira (TI-ES)**, **Luiz Vitor (Power Tunning)**, **Felipe Faria (AzureBrasil.cloud)**, **Renyo Borges (TI-ES)**, and the other organizers for all their support in enabling us to participate as speakers in another edition of the **Data & AI Saturday** in **Vitória**.
 
 ---
 
