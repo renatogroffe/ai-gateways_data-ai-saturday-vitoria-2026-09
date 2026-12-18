@@ -39,9 +39,9 @@ Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft
 ![Renato e Milton palestrando 3](img/ai-gateway-05.jpeg)
 
 
-2
 
-5
+
+
 
 7
 
