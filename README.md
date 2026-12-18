@@ -15,9 +15,6 @@ Evento: **Data & AI Saturday Vitória 2026**
 
 Data: **19/09/2026 (sábado)**
 
-25 pessoas
-
-
 Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, Cybersegurança, LLMs, Segurança, OpenBao, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, NVIDIA NeMo Guardrails, Langfuse...**
 
 Número de participantes: **25 pessoas**
