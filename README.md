@@ -29,7 +29,7 @@ Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
 Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
 
-Deixo aqui meus agradecimentos ao ao **Talles Valiatti (Microsoft MVP)**, ao **Christyan Oliveira (TI-ES)**, ao **Luiz Vitor (Power Tunning)**, ao **Felipe Faria (AzureBrasil.cloud)**, ao **Renyo Borges (TI-ES)** e demais organizadores por todo o apoio para que partipássemos como palestrantes de mais uma edição do **Data & AI Saturday** em **Vitória**.
+Deixamos aqui nossos agradecimentos ao **Talles Valiatti (Microsoft MVP)**, ao **Christyan Oliveira (TI-ES)**, ao **Luiz Vitor (Power Tunning)**, ao **Felipe Faria (AzureBrasil.cloud)**, ao **Renyo Borges (TI-ES)** e demais organizadores por todo o apoio para que partipássemos como palestrantes de mais uma edição do **Data & AI Saturday** em **Vitória**.
 
 ---
 
